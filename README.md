@@ -114,9 +114,41 @@ El comando adecuado depende de en qué etapa o zona de trabajo se encuentre el c
 ### Ramas (_branches_) y `merge`
 Permiten probar ideas o desarrollar funcionalidades en paralelo sin romper lo que ya funciona en la rama principal. Es una de las principales fortalezas de [[Git]].
 
+¡Buen avance! Aquí tienes estructurados en Markdown estos comandos con `uv` para configurar tu entorno de trabajo de **Data Engineering / Pandas**, listos para copiar y pegar en **Obsidian**:
+
+
+---
+
+# Configurar entorno de trabajo con `uv`
+
+Para inicializar un proyecto y gestionar sus dependencias y entorno virtual de forma rápida, puedes usar `uv`:
+
+```bash
+# 1. Crear el proyecto sin empaquetarlo como librería usando Python 3.14
+uv init --no-package fundamentos-pandas --python 3.14
+
+# 2. Entrar a la carpeta del proyecto
+cd fundamentos-pandas/
+
+# 3. Instalar ipykernel (para notebooks/kernels) y pandas en el entorno del proyecto
+uv add ipykernel pandas
+
+```
+
+### ¿Qué hace cada comando?
+
+* **`uv init --no-package fundamentos-pandas --python 3.14`**: Crea la estructura inicial del proyecto en la carpeta `fundamentos-pandas` configurando **Python 3.14**, sin tratar el proyecto como un paquete instalable (`--no-package`), ideal para scripts, análisis o cuadernos de trabajo.
+* **`cd fundamentos-pandas/`**: Cambia tu directorio actual dentro de la terminal hacia la nueva carpeta del proyecto.
+* **`uv add ipykernel pandas`**: Instala `ipykernel` y `pandas` en el entorno del proyecto y registra las dependencias en la configuración de `uv`.
+
+> [!TIP] Uso con notebooks
+> Instalar `ipykernel` permite que el entorno de este proyecto pueda seleccionarse como *kernel* al trabajar con notebooks interactivos.
+
 
 ---
 > [!NOTE] Ejercicios resueltos
 > Puedes revisar ejercicios resueltos en los siguientes repositorios de [[GitHub]]:
 > * https://github.com/marcell-llerena/dataengineer-g1
 > * https://github.com/lafavorita-jh/dataengineer-g1
+
+
