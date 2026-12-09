@@ -113,3 +113,10 @@ El comando adecuado depende de en qué etapa o zona de trabajo se encuentre el c
     
 ### Ramas (_branches_) y `merge`
 Permiten probar ideas o desarrollar funcionalidades en paralelo sin romper lo que ya funciona en la rama principal. Es una de las principales fortalezas de [[Git]].
+
+
+---
+> [!NOTE] Ejercicios resueltos
+> Puedes revisar ejercicios resueltos en los siguientes repositorios de [[GitHub]]:
+> * https://github.com/marcell-llerena/dataengineer-g1
+> * https://github.com/lafavorita-jh/dataengineer-g1
